@@ -1,0 +1,3 @@
+[submodule "submodules/Smartstore"]
+	path = submodules/Smartstore
+	url = https://github.com/smartstore/Smartstore.git
