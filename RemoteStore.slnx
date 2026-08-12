@@ -1,2 +1,4 @@
 <Solution>
+  <Project Path="src/RemoteStore/RemoteStore.csproj" />
+  <Project Path="src/RemoteStore.Licensing/RemoteStore.Licensing.csproj" />
 </Solution>

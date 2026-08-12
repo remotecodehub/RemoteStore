@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Product>RemoteStore</Product>
+    <Copyright>Copyright © Remote Code Hub</Copyright>
+    <Company>Remote Code Hub</Company>
+    <Authors>Remote Code Hub</Authors>
+    <Version>6.4.0.0</Version>
+    <FileVersion>6.4.0.0</FileVersion>
+    <InformationalVersion>6.4.0.0</InformationalVersion>
+    <PackageProjectUrl>https://github.com/remotecodehub/RemoteStore</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/remotecodehub/RemoteStore</RepositoryUrl>
+    <RepositoryType>Git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" Version="1.4.0" />
+    <PackageReference Include="AsyncKeyedLock" Version="8.0.2" />
+    <PackageReference Include="Autofac" Version="9.1.0" />
+    <PackageReference Include="Autofac.Extensions.DependencyInjection" Version="11.0.0" />
+    <PackageReference Include="Barcoder" Version="3.0.0" />
+    <PackageReference Include="CronExpressionDescriptor" Version="2.48.0" />
+    <PackageReference Include="HtmlSanitizer" Version="9.1.893-beta" />
+    <PackageReference Include="Humanizer" Version="3.0.10" />
+    <PackageReference Include="MailKit" Version="4.17.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.8" />
+    <PackageReference Include="Microsoft.Extensions.DependencyModel" Version="10.0.8" />
+    <PackageReference Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.18.0" />
+    <PackageReference Include="NCrontab.Signed" Version="3.4.0" />
+    <PackageReference Include="NuGet.Protocol" Version="7.3.1" />
+    <PackageReference Include="PreMailer.Net" Version="2.7.2" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
+    <PackageReference Include="SixLabors.ImageSharp.Drawing" Version="2.1.7" />
+    <PackageReference Include="System.IO.Hashing" Version="10.0.8" />
+    <PackageReference Include="System.Linq.Dynamic.Core" Version="1.7.2" />
+    <PackageReference Include="System.Memory.Data" Version="10.0.8" />
+    <PackageReference Include="System.ServiceModel.Syndication" Version="10.0.8" />
+  </ItemGroup>
+</Project>
